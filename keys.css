@@ -1,0 +1,37 @@
+/* A simple thei ang berin */
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+#keyboard-container {
+    width: 100%;
+    height: 100%;
+    background-color: #333;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    box-sizing: border-box; /* Padding-in a ti lian tur a veng */
+}
+
+.keyboard-row {
+    flex: 1;
+    display: flex;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+.key {
+    flex: 1;
+    border-radius: 5px;
+    background-color: #555;
+    color: white;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
